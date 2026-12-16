@@ -7,7 +7,7 @@ public:
             int rem = target - nums[i];
 
             if(map.find(rem) != map.end()){
-                return {map[rem],i};
+                return {map[rem], i};
             }
 
             map[nums[i]] = i;
